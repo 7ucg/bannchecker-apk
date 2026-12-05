@@ -1,9 +1,9 @@
 {
-  "version": "2.1.2",
-  "versionCode": 4012,
-  "changelog": "Per-number rate-limit handling (no more false WhatsApp mod block), 8 languages, Online Themes v2, config backup as a file, background images as files, Discord link, crash and leak fixes. Installs over 2.1.1 - no uninstall needed.",
-  "apkUrl": "https://github.com/7ucg/bannchecker-apk/raw/main/Apks/2.1.2/banchecker-arm64.apk",
-  "releaseDate": "2026-10-20",
+  "version": "2.2.0",
+  "versionCode": 4032,
+  "changelog": "New searchable in-app Help that explains every control, a News & offers tab, invite-a-friend rewards, a cloud design gallery (publish, browse & remix), in-app ban-appeals with live status, a fully responsive layout that fits any screen and font size, a friendlier design editor, clearer settings, history export as CSV/JSON, share-as-text, and many fixes. Installs over 2.1.x - no uninstall needed.",
+  "apkUrl": "https://github.com/7ucg/bannchecker-apk/raw/main/Apks/2.2.0/banchecker-arm64.apk",
+  "releaseDate": "2026-12-05",
   "minAndroidVersion": 24,
-  "downloadSize": "25MB"
+  "downloadSize": "28MB"
 }

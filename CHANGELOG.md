@@ -1,5 +1,38 @@
 # Changelog
 
+## [2.2.0] - 2026-12-05
+
+### Added
+
+- Searchable in-app Help that explains every button and bar (what it does, how, and what for), in all 8 languages; the first-run tutorial was expanded and links straight to Help
+- News and offers tab in the menu
+- Invite friends: share your invite link, enter a friend's code, and unlock a supporter badge
+- Design gallery: publish your own ban screen to the cloud, and browse and remix designs from other users
+- In-app ban appeals: submit an appeal and follow its live status, including the ban time and whether the ban is permanent
+- Export your history as CSV and JSON files through the share sheet
+- Share a result as text, not only as an image
+- Multi-number paste is detected and offers a picker
+- Report a bug or request a feature from the menu — it goes straight to the team
+
+### Changed
+
+- Fully responsive layout: the ban card, the editor preview and the settings page now adapt to your screen size and font setting - nothing is cut off, too thick, or invisible
+- Friendlier design editor: opens on a live preview, a "+ Block" picker instead of a wall of buttons, plain-language labels, undo for destructive actions, and guardrails that keep blocks on screen (a warning with "Bring on screen", plus "Fit to screen width" and "Fit layout to screen")
+- Clearer settings page: per-section reset for Colours and Texts, a reset confirmation, and a layout that stays readable on small screens, at large fonts and right-to-left
+- Everything now follows the language picker (several places used to follow the device language)
+- Per-number rate-limit cool-down with a live countdown, instead of a single global pause
+
+### Fixed
+
+- Ban time, appeal status and "permanent" now show correctly
+- Fixed an editor crash and made rendering fail-soft with a copyable report
+- Status badge in the theme preview stays legible even when text and background are set to the same colour
+- Various overflow and layout fixes on small screens, at large fonts and right-to-left
+
+### Note
+
+- Installs as an update over 2.1.x (same signing key) - no uninstall needed.
+
 ## [2.1.2] - 2026-10-20
 
 ### Added
